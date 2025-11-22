@@ -4,7 +4,7 @@ import Imagei from "/src/assets/Imagei.png";
 const Metric = () => {
   return (
     <div>
-      <div className="flex justify-start pl-12 pb-8 flex-col gap-4 text-left pt-12 w-[768px]">
+      <div className="flex justify-start pl-12 pb-8 max-w-[750px] flex-col gap-4 text-left pt-12 ">
         <h4 className="font-medium text-[16px] text-[#6941C6] ">Features</h4>
         <h1 className="font-medium text-gray-900 text-2xl">
           Cutting-edge features for advanced analytics
@@ -15,7 +15,7 @@ const Metric = () => {
         </p>
       </div>
       <div className="w-full py-16 px-4">
-        <div className="grid grid-cols-2 mx-auto maz-w-6xl gap-0">
+        <div className="grid grid-cols-2 mx-auto max-w-6xl gap-0">
           <div className="flex items-center justify-center">
             <div className="grid grid-cols-2 gap-y-10 gap-x-16 px-6">
               <div>
@@ -59,7 +59,7 @@ const Metric = () => {
           <div className="relative">
             <img
               src={Imagei}
-              className="h-full w-full object-cover"
+              className="h-full w-full object-cover max-w-[560px] max-h-[560px]"
               alt="image"
             />
           </div>

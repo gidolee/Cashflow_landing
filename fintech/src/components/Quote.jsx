@@ -3,8 +3,8 @@ import Fictionlogo from "/src/assets/Fictionlogo.png";
 import Avatar1 from "/src/assets/Avatar1.png";
 const Quote = () => {
   return (
-    <div className="flex flex-col justify-center w-full px-6 pt-12 pb-6  text-center bg-gray-50 items-center">
-      <div className="flex items-center flex-col max-w-[800px] gap-3 pt-12 px-6 text-center">
+    <div className="flex flex-col justify-center w-full px-6 pt-12  pb-12 text-center bg-gray-50 items-center">
+      <div className="flex items-center flex-col max-w-[800px] gap-3  px-6 text-center">
         <img
           src={Fictionlogo}
           className="w-30 flex justify-center text-center  items-center  "

@@ -11,7 +11,7 @@ import Footertop from "./components/Footertop";
 
 const App = () => {
   return (
-    <div>
+    <div className="bg-white">
       <Navbar />
       <Hero />
       <Proof />

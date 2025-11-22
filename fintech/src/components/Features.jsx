@@ -22,8 +22,8 @@ const Features = () => {
           </p>
         </div>
       </div>
-      <div className=" grid grid-cols-3 gap-10 text-center mx-auto px-6 pt-12 max-width-[800px]">
-        <div className="">
+      <div className=" grid grid-cols-3 gap-10 mb-12 text-center mx-auto px-6 pt-12 max-width-[800px]">
+        <div className="max-w-[384px] max-h-[178px] ">
           <MailOutlineIcon />
           <h3 className="font-medium text-[20px] text-gray-800">
             Share team inboxes
@@ -33,7 +33,7 @@ const Features = () => {
             everyone on the same page and in the loop.
           </p>
         </div>
-        <div>
+        <div className="max-w-[384px] max-h-[178px]">
           <OfflineBoltIcon />
           <h3 className="text-[20px] font-medium text-gray-800">
             Deliver instant answers
@@ -43,7 +43,7 @@ const Features = () => {
             everything your customers need to be happy.
           </p>
         </div>
-        <div>
+        <div className="max-w-[384px] max-h-[178px]">
           <BarChartIcon />
           <h3 className="text-[20px] font-medium text-gray-800">
             Manage your team with reports
@@ -53,7 +53,7 @@ const Features = () => {
             filter, export, and drilldown on the data in a couple clicks.
           </p>
         </div>
-        <div>
+        <div className="max-w-[384px] max-h-[178px]">
           <TagFacesIcon />
           <h3 className="text-[20px] font-medium text-gray-800">
             Connect with customers
@@ -64,7 +64,7 @@ const Features = () => {
             confusion.
           </p>
         </div>
-        <div>
+        <div className="max-w-[384px] max-h-[178px]">
           <AccountTreeIcon />
           <h3 className="text-[20px] font-medium text-gray-800">
             Connect the tools you already use
@@ -74,7 +74,7 @@ const Features = () => {
             efficient and familiar. Plus, our extensive developer tools.{" "}
           </p>
         </div>
-        <div>
+        <div className="max-w-[384px] max-h-[178px]">
           <ChatBubbleOutlineIcon />
           <h3 className="text-[20px] font-medium text-gray-800">
             Our people make the difference

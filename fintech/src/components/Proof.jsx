@@ -10,7 +10,7 @@ const Proof = () => {
         </p>
       </div>
       <div className="flex items-center p-4 justify-center">
-        <img src={Logos} alt="" />
+        <img src={Logos} className="" alt="" />
       </div>
     </div>
   );
